@@ -4,11 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog</title>
+    <style>
+    header{
+    background-color:;
+    }
 </head>
 <body>
     <header>
         <h1>Meu Blog Tech</h1>
         <p>Vou compartilhar conhecimentos sobre tecnologia</p>
     </header>
+    <mein>
+         <h2>meu primeiro</h2>
+         <p>por: Leandro</p>
+         <p>Boas vindas ao nona Blog</p>
+    <mein>
 </body>
 </html>
